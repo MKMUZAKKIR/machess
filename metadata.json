@@ -1,0 +1,6 @@
+{
+  "name": "CrownChess",
+  "description": "100% offline chess app with Pass & Play, adaptive AI opponent (800-3000+ Elo), full FIDE rules, clock controls, themes, PGN export, and game review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
